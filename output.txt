@@ -1,0 +1,34 @@
+========== TOKEN OUTPUT ==========
+
+keyword : start
+keyword : num
+identifier : 1sum
+operator : =
+num : 10
+delimiter : ;
+
+keyword : num
+identifier : 2count
+operator : =
+num : 20
+delimiter : ;
+
+keyword : show
+string : "Total"
+delimiter : ;
+
+identifier : 1sum
+operator : =
+identifier : 1sum
+operator : +
+identifier : 2count
+delimiter : ;
+
+Lexical Error : abc
+Lexical Error : .34
+Lexical Error : @
+Lexical Error : Unterminated string
+
+keyword : stop
+
+========== END ==========
